@@ -32,20 +32,20 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-01 by Customs Administration of North Macedonia — 10 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-12-01 by Customs Administration of North Macedonia — 10 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | MKD | monthly | 38.3872 |
-| CAD | MKD | monthly | 39.1131 |
-| CHF | MKD | monthly | 66.7257 |
-| DKK | MKD | monthly | 8.2459 |
-| EUR | MKD | monthly | 61.6345 |
-| GBP | MKD | monthly | 73.35 |
-| JPY | MKD | monthly | 0.3475 |
-| NOK | MKD | monthly | 5.8563 |
-| SEK | MKD | monthly | 5.5412 |
-| USD | MKD | monthly | 54.9572 |
+| AUD | MKD | monthly | 37.7004 |
+| CAD | MKD | monthly | 39.1696 |
+| CHF | MKD | monthly | 66.6219 |
+| DKK | MKD | monthly | 8.2291 |
+| EUR | MKD | monthly | 61.512 |
+| GBP | MKD | monthly | 73.8395 |
+| JPY | MKD | monthly | 0.3514 |
+| NOK | MKD | monthly | 5.8165 |
+| SEK | MKD | monthly | 5.5366 |
+| USD | MKD | monthly | 55.976 |
 
 </details>
 
